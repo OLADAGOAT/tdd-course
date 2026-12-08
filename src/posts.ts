@@ -17,7 +17,14 @@ export type CreatePostInput = {
 let nextId = 1;
 
 export function createPost(input: CreatePostInput): Post {
-  throw new Error("not implemented");
+  return {
+    id: nextId++,
+    title: input.title,
+    body: input.body,
+    authorId: input.authorId,
+    tags: [...(input.tags ?? [])],
+    createdAt: new Date().toISOString(),
+  };
 }
 
 export function getPostsByAuthor(
