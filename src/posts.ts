@@ -38,5 +38,5 @@ export function countPostsByAuthor(
   posts: Post[],
   authorId: number
 ): number {
-  throw new Error("not implemented");
+  return posts.filter((p) => p.authorId === authorId).length;
 }
