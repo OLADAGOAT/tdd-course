@@ -18,7 +18,7 @@ describe("sayHello", () => {
     [undefined, "undefined"],
     [{ name: "Bob" }, "an object"],
     [[1, 2, 3], "an array"],
-  ])("throws when passed %s (%s)", (input) => {
+  ])("throws when passed %s (%s)", (input, _description) => {
     expect(() => sayHello(input)).toThrow(
       ERROR_MESSAGES.stringError
     );
