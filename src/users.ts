@@ -65,5 +65,5 @@ export function filterUsersByCountry(
   users: User[],
   country: string
 ): User[] {
-  throw new Error("not implemented");
+  return users.filter((u) => u.address?.country === country);
 }
