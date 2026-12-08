@@ -58,7 +58,7 @@ export function findUserByEmail(
   users: User[],
   email: string
 ): User | null {
-  throw new Error("not implemented");
+  return users.find((u) => u.email === email) ?? null;
 }
 
 export function filterUsersByCountry(
