@@ -48,7 +48,10 @@ export function formatUser(
 }
 
 export function addSkill(user: User, skill: string): User {
-  throw new Error("not implemented");
+  return {
+    ...user,
+    skills: [...user.skills, skill],
+  };
 }
 
 export function findUserByEmail(
