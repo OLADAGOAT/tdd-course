@@ -24,7 +24,17 @@ export type CreateUserInput = {
 let nextId = 1;
 
 export function createUser(input: CreateUserInput): User {
-  throw new Error("not implemented");
+  return {
+    id: nextId++,
+    name: input.name,
+    email: input.email,
+    address: {
+      city: input.address?.city ?? null,
+      country: input.address?.country ?? null,
+    },
+    skills: [...(input.skills ?? [])],
+    avatar: input.avatar ?? null,
+  };
 }
 
 export function formatUser(
