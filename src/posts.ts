@@ -38,5 +38,5 @@ export function countPostsByAuthor(
   posts: Post[],
   authorId: number
 ): number {
-  return posts.filter((p) => p.authorId === authorId).length;
+  return getPostsByAuthor(posts, authorId).length;
 }
