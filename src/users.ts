@@ -1,0 +1,52 @@
+export type User = {
+  id: number;
+  name: string;
+  email: string;
+  address: {
+    city: string | null;
+    country: string | null;
+  };
+  skills: string[];
+  avatar: string | null;
+};
+
+export type CreateUserInput = {
+  name: string;
+  email: string;
+  address?: {
+    city?: string | null;
+    country?: string | null;
+  };
+  skills?: string[];
+  avatar?: string | null;
+};
+
+let nextId = 1;
+
+export function createUser(input: CreateUserInput): User {
+  throw new Error("not implemented");
+}
+
+export function formatUser(
+  user: User
+): Pick<User, "id" | "name" | "email"> {
+  throw new Error("not implemented");
+}
+
+export function addSkill(user: User, skill: string): User {
+  throw new Error("not implemented");
+}
+
+export function findUserByEmail(
+  users: User[],
+  email: string
+): User | null {
+  throw new Error("not implemented");
+}
+
+export function filterUsersByCountry(
+  users: User[],
+  country: string
+): User[] {
+  throw new Error("not implemented");
+}
