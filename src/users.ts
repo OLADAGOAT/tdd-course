@@ -40,7 +40,11 @@ export function createUser(input: CreateUserInput): User {
 export function formatUser(
   user: User
 ): Pick<User, "id" | "name" | "email"> {
-  throw new Error("not implemented");
+  return {
+    id: user.id,
+    name: user.name,
+    email: user.email,
+  };
 }
 
 export function addSkill(user: User, skill: string): User {
